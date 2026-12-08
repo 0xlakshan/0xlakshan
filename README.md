@@ -12,8 +12,8 @@ If you're interested in collaborating, email is the best way to reach me i check
 
 #### OSS Contributions
 * https://github.com/vercel/ai/pull/9437 - Introduced embedding model middleware for centralized embedding customization
-* https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/729 - Allow opting out of default Chrome launch arguments
-* https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/748 - Support `resize_page` when browser window is maximized
+* [ChromeDevTools/chrome-devtools-mcp#729](https://web.archive.org/web/20260425113725/https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/729) - Allow opting out of default Chrome launch arguments
+* [ChromeDevTools/chrome-devtools-mcp#748](https://web.archive.org/web/20260215045926/https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/748) - Support `resize_page` when browser window is maximized
 * https://github.com/TanStack/db/pull/551 - Added select option to extract items while preserving metadata
 * https://github.com/nodejs/userland-migrations/pull/166 - Added support for rmdir imports with aliases
 * https://github.com/nodejs/userland-migrations/pull/168 - Implemented support for detecting member expression require nodes
